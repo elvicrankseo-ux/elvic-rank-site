@@ -9,6 +9,8 @@ type SectionHeadingProps = {
   title: ReactNode;
   description?: string;
   align?: "left" | "center";
+  /** Render the heading semantically as h1 (for index pages) or h2 (default). */
+  as?: "h1" | "h2";
   /** "dark" for sections on the ink background (e.g. Free Audit). */
   tone?: "light" | "dark";
   className?: string;
@@ -19,10 +21,12 @@ export function SectionHeading({
   title,
   description,
   align = "center",
+  as = "h2",
   tone = "light",
   className,
 }: SectionHeadingProps) {
   const isDark = tone === "dark";
+  const HeadingTag = as;
 
   return (
     <motion.div
@@ -49,14 +53,14 @@ export function SectionHeading({
           {eyebrow}
         </span>
       )}
-      <h2
+      <HeadingTag
         className={cn(
           "mt-5 font-display text-3xl font-medium tracking-tight sm:text-4xl",
           isDark ? "text-ink-foreground" : "text-foreground"
         )}
       >
         {title}
-      </h2>
+      </HeadingTag>
       {description && (
         <p
           className={cn(

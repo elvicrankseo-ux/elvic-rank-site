@@ -81,7 +81,7 @@ export function Navbar() {
             }}
             className="flex items-center gap-2.5 font-display text-xl font-medium tracking-tight text-foreground sm:ml-0 absolute left-1/2 -translate-x-1/2 sm:static sm:translate-x-0"
           >
-            <Image src="/logo.jpg" alt="" width={32} height={32} className="rounded-lg" priority />
+            <Image src="/logo.jpg" alt="Elvic Rank logo" width={32} height={32} className="rounded-lg" priority />
             Elvic<span className="text-accent-deep">Rank</span>
           </Link>
 

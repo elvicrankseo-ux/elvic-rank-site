@@ -2,10 +2,9 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, MessageCircle, Send } from "lucide-react";
+import { Mail } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { SocialLinks } from "@/components/ui/social-links";
-import { trackEvent } from "@/lib/analytics";
 
 const quickLinks = siteConfig.nav.slice(0, 4);
 const resourceLinks = siteConfig.nav.slice(4);
@@ -36,7 +35,7 @@ export function Footer() {
             >
               <Image
                 src="/logo.jpg"
-                alt=""
+                alt="Elvic Rank logo"
                 width={32}
                 height={32}
                 className="rounded-lg"

@@ -91,7 +91,13 @@ const faqs = [
   },
 ];
 
-export function FAQ({ limit }: { limit?: number }) {
+export function FAQ({
+  limit,
+  headingAs = "h2",
+}: {
+  limit?: number;
+  headingAs?: "h1" | "h2";
+}) {
   const displayedFaqs = limit ? faqs.slice(0, limit) : faqs;
   const jsonLd = getFaqSchema(displayedFaqs);
 
@@ -103,6 +109,7 @@ export function FAQ({ limit }: { limit?: number }) {
       />
       <div className="mx-auto max-w-4xl px-6 lg:px-8">
         <SectionHeading
+          as={headingAs}
           eyebrow="FAQ"
           title="Questions worth asking before you hire us"
           description="Straight answers. If yours isn't here, ask us directly."

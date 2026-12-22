@@ -133,7 +133,8 @@ function QuickContactCard({
   );
 }
 
-export function Contact() {
+export function Contact({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
+  const HeadingTag = headingAs;
   const [values, setValues] = useState<FormState>(initialState);
   const [errors, setErrors] = useState<FormErrors>({});
   const [status, setStatus] = useState<"idle" | "sent">("idle");
@@ -176,9 +177,9 @@ export function Contact() {
               <span className="inline-flex items-center rounded-full bg-accent/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-accent-deep border border-accent/20">
                 Contact
               </span>
-              <h2 className="mt-8 font-display text-3xl font-bold leading-tight text-foreground sm:text-4xl">
+              <HeadingTag className="mt-8 font-display text-3xl font-bold leading-tight text-foreground sm:text-4xl">
                 Let&apos;s talk about your rankings.
-              </h2>
+              </HeadingTag>
               <p className="mt-6 text-base leading-relaxed text-muted-dark max-w-md">
                 Questions, partnership ideas, or you&apos;re just not sure where to start — reach out directly.
               </p>

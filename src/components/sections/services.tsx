@@ -8,7 +8,13 @@ import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
 import { services } from "@/data/services";
 
-export function Services({ featuredSlugs }: { featuredSlugs?: string[] }) {
+export function Services({
+  featuredSlugs,
+  headingAs = "h2",
+}: {
+  featuredSlugs?: string[];
+  headingAs?: "h1" | "h2";
+}) {
   const prefersReducedMotion = useReducedMotion();
 
   const displayServices = featuredSlugs
@@ -27,6 +33,7 @@ export function Services({ featuredSlugs }: { featuredSlugs?: string[] }) {
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-8">
         <SectionHeading
+          as={headingAs}
           eyebrow="What we do"
           title="Everything Your Business Needs to Grow Online"
           description="From building your digital foundation to increasing visibility and generating leads, we bring the essential pieces of digital growth together."

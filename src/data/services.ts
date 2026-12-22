@@ -49,7 +49,7 @@ export const services: Service[] = [
       "SEO-Ready Architecture",
       "Custom Functionality"
     ],
-    metaTitle: "Web Development Services | Elvic Rank",
+    metaTitle: "Web Development Services",
     metaDescription: "Build a fast, modern, conversion-focused website designed to represent your business, support search visibility, and turn visitors into customers.",
     heroIntro: "Your website should do more than look good. It should communicate your value, build trust, perform well, and make it easy for the right customers to take action. Elvic Rank builds modern, high-performance websites designed around your business, your customers, and your growth goals.",
     whoItsFor: "Local and service-based businesses, growing companies, professional service businesses, startups, businesses with outdated websites, businesses launching a new digital presence, and companies that need custom functionality.",
@@ -106,7 +106,7 @@ export const services: Service[] = [
       "Authority Development",
       "SEO Monitoring"
     ],
-    metaTitle: "SEO Services | Elvic Rank",
+    metaTitle: "SEO Services",
     metaDescription: "Increase organic search visibility with technical SEO, content strategy, on-page optimization, and a strategy built around your business goals.",
     heroIntro: "A strong business deserves to be visible when potential customers are looking for what it offers. Elvic Rank builds SEO strategies designed to improve organic visibility, attract relevant traffic, and create sustainable opportunities for growth.",
     whoItsFor: "Local businesses, service businesses, growing companies, e-commerce businesses, professional services, businesses entering competitive markets, and businesses with declining organic traffic.",
@@ -162,7 +162,7 @@ export const services: Service[] = [
       "Review Strategy",
       "Local Performance Monitoring"
     ],
-    metaTitle: "Local SEO Services | Elvic Rank",
+    metaTitle: "Local SEO Services",
     metaDescription: "Improve local search and Google Maps visibility with Local SEO, Google Business Profile optimization, citations, content, and local strategy.",
     heroIntro: "When customers search for a service near them, your business needs to be easy to discover, understand, and trust. Elvic Rank helps local businesses strengthen their presence across Google Search, Maps, and local discovery.",
     whoItsFor: "Restoration companies, roofing companies, HVAC businesses, plumbers, towing companies, remodeling businesses, cleaning companies, home service businesses, and other location-dependent businesses.",
@@ -218,7 +218,7 @@ export const services: Service[] = [
       "Digital Authority",
       "AI Visibility Strategy"
     ],
-    metaTitle: "Generative Engine Optimization (GEO) Services | Elvic Rank",
+    metaTitle: "GEO & AI Search Optimization Services",
     metaDescription: "Build stronger visibility across AI-powered search and discovery with Generative Engine Optimization, structured content, entity clarity, and digital authority.",
     heroIntro: "Search is changing. People are increasingly asking AI-powered systems questions instead of relying exclusively on traditional search results. GEO helps businesses prepare their digital presence for this changing discovery landscape.",
     whoItsFor: "Businesses entering competitive markets, established brands, local businesses, professional service companies, companies investing in content, and businesses concerned about changing search behavior.",
@@ -271,7 +271,7 @@ export const services: Service[] = [
       "Lead & Customer Workflows",
       "AI Strategy"
     ],
-    metaTitle: "AI Solutions & Automation Services | Elvic Rank",
+    metaTitle: "AI Solutions & Automation Services",
     metaDescription: "Use AI and automation to streamline business processes, improve productivity, create content, and build smarter digital workflows.",
     heroIntro: "AI should do more than generate text. We help businesses identify practical ways to use AI and automation to save time, improve workflows, and create better digital experiences.",
     whoItsFor: "Growing businesses, agencies, service companies, teams with repetitive workflows, businesses producing large amounts of content, and companies looking to automate manual processes.",
@@ -324,7 +324,7 @@ export const services: Service[] = [
       "Conversion Tracking",
       "Optimization"
     ],
-    metaTitle: "Google Ads Management | Elvic Rank",
+    metaTitle: "Google Ads Management",
     metaDescription: "Reach high-intent customers with strategic Google Ads campaigns, conversion-focused landing pages, tracking, and ongoing optimization.",
     heroIntro: "Organic visibility takes time. Google Ads can put your business in front of people actively searching for products and services like yours. Elvic Rank builds and manages campaigns focused on relevant traffic, measurable actions, and efficient growth.",
     whoItsFor: "Local service businesses, businesses launching new services, businesses that need faster visibility, businesses with measurable conversion goals, and companies operating in competitive markets.",
@@ -378,7 +378,7 @@ export const services: Service[] = [
       "Retargeting",
       "Performance Optimization"
     ],
-    metaTitle: "Meta Ads Management | Facebook & Instagram Advertising | Elvic Rank",
+    metaTitle: "Meta Ads Management (Facebook & Instagram)",
     metaDescription: "Reach your ideal audience with strategic Facebook and Instagram advertising campaigns designed around awareness, leads, conversions, and growth.",
     heroIntro: "Your next customer may not be searching for you yet. Meta advertising helps businesses reach potential customers based on interests, behaviors, demographics, and other targeting signals. Elvic Rank creates campaigns designed to attract attention and move people toward action.",
     whoItsFor: "Service businesses, e-commerce businesses, local businesses, brands launching products, businesses building awareness, and businesses with strong visual offers.",
@@ -432,7 +432,7 @@ export const services: Service[] = [
       "Promotional Content",
       "Brand Content"
     ],
-    metaTitle: "Content & Social Media Marketing | Elvic Rank",
+    metaTitle: "Content & Social Media Marketing",
     metaDescription: "Build a stronger digital presence with strategic content, social media marketing, AI-assisted content creation, and consistent brand communication.",
     heroIntro: "Your digital presence should tell people what you do, why they should trust you, and why they should choose you. Elvic Rank helps businesses create strategic content and maintain a consistent presence across digital channels.",
     whoItsFor: "Businesses struggling to stay consistent online, brands building awareness, service businesses, businesses launching new offers, companies with limited internal content resources, and businesses looking to strengthen their online presence.",

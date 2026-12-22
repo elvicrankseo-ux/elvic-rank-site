@@ -8,11 +8,12 @@ export function getOrganizationSchema() {
     "@id": `${siteConfig.url}/#organization`,
     name: siteConfig.name,
     url: siteConfig.url,
+    logo: `${siteConfig.url}/logo.jpg`,
     description: siteConfig.description,
     ...(siteConfig.phone ? { telephone: siteConfig.phone.e164 } : {}),
     email: siteConfig.email,
     areaServed: ["United States"],
-    sameAs: Object.values(siteConfig.social),
+    sameAs: Object.values(siteConfig.social).filter(Boolean),
   };
 }
 
